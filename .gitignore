@@ -1,0 +1,14 @@
+# Ambientes Virtuais
+venv/
+env/
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos do VS Code
+.vscode/
+
+# Dados locais (vou ignorar os CSVs por enquanto para não pesar o repo)
+*.csv
